@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrophyHunter</title>
+<meta name="description" content="Free app that keeps PlayStation trophy guides offline. For Android, Windows, macOS and Linux.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#00204A">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="intro">
+      <p class="brand"><img src="images/icon.png" width="56" height="56" alt=""> TrophyHunter</p>
+      <h1>Trophy guides that work offline</h1>
+      <p class="lead">Search for a PlayStation game, keep its guide on your device and tick off every step to platinum. Free, without an account.</p>
+      <!-- The names carry no version, so these links always lead to the latest release. -->
+      <ul class="downloads" id="download">
+        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-android.apk"><strong>Android</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>APK, 65 MB<br>Android 7 or newer</span></a></li>
+        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-windows-setup.exe"><strong>Windows</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>Setup, 13 MB<br>64-bit</span></a></li>
+        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-macos.zip"><strong>macOS</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>ZIP, 24 MB<br>macOS 12 or newer</span></a></li>
+        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-linux.AppImage"><strong>Linux</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>AppImage, 12 MB<br>64-bit, from 2024</span></a></li>
+      </ul>
+      <p class="hint">Most systems warn you at the first start. <a href="#first-start">Why, and what to do</a></p>
+    </div>
+    <div class="phones">
+      <img src="images/phone-games.webp" width="640" height="1385" alt="The collection of games, with the game in progress at the top">
+      <img src="images/phone-trophies.webp" width="640" height="1385" alt="The list of trophies of a game in dark mode">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap feature">
+    <div>
+      <h2>Always know the next step</h2>
+      <p>The roadmap opens where you stopped. Tick off steps, trophies and the lists inside a guide, and see how far you are.</p>
+      <h2>Miss nothing</h2>
+      <p>Tags mark trophies that you can miss or that need an online game. Bookmark the ones you are after and write notes next to them.</p>
+    </div>
+    <div class="pair">
+      <img src="images/phone-roadmap.webp" width="640" height="1385" loading="lazy" alt="The roadmap of a game with its current step open">
+      <img src="images/phone-trophy.webp" width="640" height="1385" loading="lazy" alt="A trophy that can be missed, with its explanation">
+    </div>
+  </section>
+
+  <section class="wrap wide">
+    <h2>More room on a tablet or computer</h2>
+    <p>The list and the details stand side by side. Light and dark follow your system, and the app speaks English and German.</p>
+    <img src="images/tablet.webp" width="1800" height="1251" loading="lazy" alt="The list of trophies next to the details of one trophy on a tablet">
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Your data stays with you</h2>
+      <div class="columns">
+      <p>Guides, ticks and notes are stored only on your device. There is no server behind the app, no advertising and no tracking. It goes online when you search for a game, open a page or refresh something, and then loads directly from the guide sites and GitHub.</p>
+      <p>A backup file takes your ticks, favourites and notes to another device.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="first-start">
+    <h2>The first start</h2>
+    <p>TrophyHunter is a hobby project without the paid certificates of Apple and Microsoft. Their systems cannot check who made the app, so they warn you. Go on only if you downloaded it from this page.</p>
+    <div class="steps">
+      <article>
+        <h3>Android</h3>
+        <ol>
+          <li>Open the APK.</li>
+          <li>Allow your browser or file manager to install apps when Android asks.</li>
+          <li>Tap Install.</li>
+        </ol>
+      </article>
+      <article>
+        <h3>Windows</h3>
+        <ol>
+          <li>Open the setup.</li>
+          <li>In the blue SmartScreen window choose “More info”.</li>
+          <li>Choose “Run anyway”.</li>
+        </ol>
+      </article>
+      <article>
+        <h3>macOS</h3>
+        <ol>
+          <li>Unpack the ZIP, move the app to Applications and open it once. macOS blocks it.</li>
+          <li>Open System Settings, then Privacy &amp; Security.</li>
+          <li>Scroll down to Security and choose “Open Anyway”.</li>
+        </ol>
+      </article>
+      <article>
+        <h3>Linux</h3>
+        <ol>
+          <li>Make the file executable in its properties, or with <code>chmod +x</code>.</li>
+          <li>Open it. It needs GTK 3 and glibc 2.39, as in Ubuntu 24.04.</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="https://github.com/rehlma/TrophyHunter/releases/latest">What is new</a> <a href="https://github.com/rehlma/TrophyHunter/issues">Report a problem</a></p>
+    <p>TrophyHunter is a free, private project by Maikel Rehl. It is not affiliated with Sony Interactive Entertainment, PowerPyx or trophies.de. PlayStation is a trademark of Sony Interactive Entertainment. The guides belong to their authors. The games in the pictures are invented.</p>
+    <p>This page sets no cookies and loads nothing from other sites. It is hosted by GitHub, which sees your IP address when you visit.</p>
+  </div>
+</footer>
+
+</body>
+</html>
