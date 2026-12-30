@@ -28,8 +28,13 @@ p { margin: 12px 0 0; max-width: 62ch; }
 .hero { background: linear-gradient(#0A2E57, var(--deep)); color: #FFFFFF; overflow: hidden; }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 56px; }
 .intro { padding: 48px 0 56px; }
-.brand { display: flex; align-items: center; gap: 14px; margin: 0 0 40px; font: 700 28px/1 "Barlow Condensed", sans-serif; }
-.brand img { border-radius: 12px; box-shadow: 0 0 0 1px #FFFFFF26; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 40px; }
+.top nav { display: flex; flex: none; padding: 4px; border-radius: 14px; background: #FFFFFF1F; }
+.top nav a { min-width: 44px; padding: 8px 10px; border-radius: 10px; font-size: 16px; font-weight: 600; line-height: 1.5; text-align: center; text-decoration: none; }
+.top nav a:hover { background: #FFFFFF1F; }
+.top nav a[aria-current] { background: #FFFFFF; color: var(--deep); }
+.brand { display: flex; align-items: center; gap: 14px; margin: 0; font: 700 28px/1 "Barlow Condensed", sans-serif; }
+.brand img { flex: none; border-radius: 12px; box-shadow: 0 0 0 1px #FFFFFF26; }
 .lead { font-size: 20px; color: #D5DFED; }
 .hero a { color: #FFFFFF; }
 .downloads { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
@@ -68,7 +73,7 @@ footer p { max-width: 80ch; }
 @media (max-width: 860px) {
   .hero .wrap, .feature { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .intro { padding: 28px 0 0; }
-  .brand { margin-bottom: 28px; }
+  .top { margin-bottom: 28px; }
   .phones { min-height: 0; height: min(100vw, 560px); max-width: 480px; width: 100%; margin: 0 auto; }
   .phones img:first-child { top: 40px; }
   .phones img:last-child { top: 88px; }
@@ -81,5 +86,9 @@ footer p { max-width: 80ch; }
   .steps, .columns { grid-template-columns: minmax(0, 1fr); }
   .downloads a { padding: 12px 10px 14px 14px; }
   .downloads svg { top: 15px; right: 11px; width: 20px; height: 20px; }
+}
+@media (max-width: 380px) {
+  .brand { gap: 10px; font-size: 24px; }
+  .brand img { width: 44px; height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

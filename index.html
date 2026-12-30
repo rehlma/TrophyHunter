@@ -7,23 +7,34 @@
 <meta name="description" content="Free app that keeps PlayStation trophy guides offline. For Android, Windows, macOS and Linux.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#00204A">
+<link rel="alternate" hreflang="en" href="https://rehlma.github.io/TrophyHunter/">
+<link rel="alternate" hreflang="de" href="https://rehlma.github.io/TrophyHunter/de/">
+<link rel="alternate" hreflang="x-default" href="https://rehlma.github.io/TrophyHunter/">
 <link rel="icon" href="images/icon.png">
 <link rel="stylesheet" href="style.css">
+<script src="language.js"></script>
 </head>
 <body>
 
 <header class="hero">
   <div class="wrap">
     <div class="intro">
-      <p class="brand"><img src="images/icon.png" width="56" height="56" alt=""> TrophyHunter</p>
+      <div class="top">
+        <p class="brand"><img src="images/icon.png" width="56" height="56" alt=""> TrophyHunter</p>
+        <nav aria-label="Language">
+          <a href="index.html?lang=en" hreflang="en" aria-label="English" aria-current="true">EN</a>
+          <a href="de/index.html?lang=de" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+        </nav>
+      </div>
       <h1>Trophy guides that work offline</h1>
       <p class="lead">Search for a PlayStation game, keep its guide on your device and tick off every step to platinum. Free, without an account.</p>
+      <p class="lead">The app is available in English and German.</p>
       <!-- The names carry no version, so these links always lead to the latest release. -->
       <ul class="downloads" id="download">
-        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-android.apk"><strong>Android</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>APK, 65 MB<br>Android 7 or newer</span></a></li>
-        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-windows-setup.exe"><strong>Windows</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>Setup, 13 MB<br>64-bit</span></a></li>
-        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-macos.zip"><strong>macOS</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>ZIP, 24 MB<br>macOS 12 or newer</span></a></li>
-        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-linux.AppImage"><strong>Linux</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>AppImage, 12 MB<br>64-bit, from 2024</span></a></li>
+        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-android.apk"><strong>Android</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>APK<br>Android 7 or newer</span></a></li>
+        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-windows-setup.exe"><strong>Windows</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>Setup<br>64-bit</span></a></li>
+        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-macos.zip"><strong>macOS</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>ZIP<br>macOS 12 or newer</span></a></li>
+        <li><a href="https://github.com/rehlma/TrophyHunter/releases/latest/download/TrophyHunter-linux.AppImage"><strong>Linux</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>AppImage<br>64-bit, from 2024</span></a></li>
       </ul>
       <p class="hint">Most systems warn you at the first start. <a href="#first-start">Why, and what to do</a></p>
     </div>
@@ -50,7 +61,7 @@
 
   <section class="wrap wide">
     <h2>More room on a tablet or computer</h2>
-    <p>The list and the details stand side by side. Light and dark follow your system, and the app speaks English and German.</p>
+    <p>The list and the details stand side by side. Light and dark follow your system.</p>
     <img src="images/tablet.webp" width="1800" height="1251" loading="lazy" alt="The list of trophies next to the details of one trophy on a tablet">
   </section>
 
@@ -107,7 +118,7 @@
   <div class="wrap">
     <p><a href="https://github.com/rehlma/TrophyHunter/releases/latest">What is new</a> <a href="https://github.com/rehlma/TrophyHunter/issues">Report a problem</a></p>
     <p>TrophyHunter is a free, private project by Maikel Rehl. It is not affiliated with Sony Interactive Entertainment, PowerPyx or trophies.de. PlayStation is a trademark of Sony Interactive Entertainment. The guides belong to their authors. The games in the pictures are invented.</p>
-    <p>This page sets no cookies and loads nothing from other sites. It is hosted by GitHub, which sees your IP address when you visit.</p>
+    <p>This page sets no cookies and loads nothing from other sites. If you choose a language, only your browser remembers it. It is hosted by GitHub, which sees your IP address when you visit.</p>
   </div>
 </footer>
 
